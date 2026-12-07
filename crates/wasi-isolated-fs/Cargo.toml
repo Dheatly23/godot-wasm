@@ -48,8 +48,11 @@ features = [
 workspace = true
 default-features = true
 
-[target.'cfg(windows)'.dependencies]
-windows-sys = "0.61"
+[target.'cfg(windows)'.dependencies.windows-sys]
+version = "0.101"
+features = [
+  "Wdk_Storage_FileSystem",
+]
 
 [dev-dependencies]
 proptest = { workspace = true }

@@ -10,7 +10,8 @@ use anyhow::{Result as AnyResult, bail};
 use cfg_if::cfg_if;
 use godot::prelude::*;
 use once_cell::sync::OnceCell;
-use parking_lot::{Mutex, RawMutex, lock_api::RawMutex as RawMutexTrait};
+use parking_lot::{Mutex, RawMutex};
+use parking_lot::lock_api::{RawMutex as RawMutexTrait, GuardNoSend};
 use rayon::prelude::*;
 use scopeguard::guard;
 use tracing::{Level, debug, debug_span, error, info, instrument, trace_span, warn};
@@ -576,7 +577,7 @@ impl InnerLock {
                     v.lock();
                     debug!(handle = ?(v as *const RawMutex), "Locked store");
                 });
-                _guard.unlock();
+                _guard.unlock(GuardNoSend::new());
                 debug!(handle = ?(*_guard as *const RawMutex), "Unlocked store");
             }
         } else {
