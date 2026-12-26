@@ -1,4 +1,4 @@
-[gd_resource type="Theme" load_steps=37 format=3 uid="uid://cia5aaiffmela"]
+[gd_resource type="Theme" format=3 uid="uid://cia5aaiffmela"]
 
 [ext_resource type="Texture2D" uid="uid://cnps27bugfq4c" path="res://img/Panel.png" id="2"]
 [ext_resource type="Texture2D" uid="uid://cteblfclicpc1" path="res://img/Checked.png" id="3"]

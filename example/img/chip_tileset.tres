@@ -1,4 +1,4 @@
-[gd_resource type="TileSet" load_steps=3 format=3 uid="uid://djo14d5vl1f1i"]
+[gd_resource type="TileSet" format=3 uid="uid://djo14d5vl1f1i"]
 
 [ext_resource type="Texture2D" uid="uid://cbji83x5yog62" path="res://img/Chip.png" id="1"]
 

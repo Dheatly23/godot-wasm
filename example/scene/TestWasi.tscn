@@ -1,9 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://dfl1g8vtwmt2f"]
+[gd_scene format=3 uid="uid://dfl1g8vtwmt2f"]
 
 [ext_resource type="Theme" uid="uid://cia5aaiffmela" path="res://theme/default.tres" id="1_chlx7"]
 [ext_resource type="Script" uid="uid://dcnki4p1ggbod" path="res://script/TestWasi.gd" id="2_juees"]
 
-[node name="Root" type="Control"]
+[node name="Root" type="Control" unique_id=1531091816]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -14,7 +14,7 @@ mouse_filter = 2
 theme = ExtResource("1_chlx7")
 script = ExtResource("2_juees")
 
-[node name="Center" type="CenterContainer" parent="."]
+[node name="Center" type="CenterContainer" parent="." unique_id=1286264879]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -22,53 +22,53 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Panel" type="PanelContainer" parent="Center"]
+[node name="Panel" type="PanelContainer" parent="Center" unique_id=1195294495]
 custom_minimum_size = Vector2(200, 200)
 layout_mode = 2
 
-[node name="VBox" type="VBoxContainer" parent="Center/Panel"]
+[node name="VBox" type="VBoxContainer" parent="Center/Panel" unique_id=818309906]
 layout_mode = 2
 
-[node name="HBox" type="HBoxContainer" parent="Center/Panel/VBox"]
+[node name="HBox" type="HBoxContainer" parent="Center/Panel/VBox" unique_id=1362547494]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="Content" type="CodeEdit" parent="Center/Panel/VBox/HBox"]
+[node name="Content" type="CodeEdit" parent="Center/Panel/VBox/HBox" unique_id=639902879]
 custom_minimum_size = Vector2(300, 300)
 layout_mode = 2
 size_flags_horizontal = 3
 editable = false
 gutters_draw_line_numbers = true
 
-[node name="VBox" type="VBoxContainer" parent="Center/Panel/VBox/HBox"]
+[node name="VBox" type="VBoxContainer" parent="Center/Panel/VBox/HBox" unique_id=1693888614]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="Center/Panel/VBox/HBox/VBox"]
+[node name="Label" type="Label" parent="Center/Panel/VBox/HBox/VBox" unique_id=471407727]
 layout_mode = 2
 text = "Files"
 
-[node name="Tree" type="Tree" parent="Center/Panel/VBox/HBox/VBox"]
+[node name="Tree" type="Tree" parent="Center/Panel/VBox/HBox/VBox" unique_id=590751490]
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="VBox2" type="VBoxContainer" parent="Center/Panel/VBox/HBox"]
+[node name="VBox2" type="VBoxContainer" parent="Center/Panel/VBox/HBox" unique_id=1062693913]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="Center/Panel/VBox/HBox/VBox2"]
+[node name="Label" type="Label" parent="Center/Panel/VBox/HBox/VBox2" unique_id=210239022]
 layout_mode = 2
 text = "Tests"
 
-[node name="Items" type="ItemList" parent="Center/Panel/VBox/HBox/VBox2"]
+[node name="Items" type="ItemList" parent="Center/Panel/VBox/HBox/VBox2" unique_id=663159026]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="Preview2" type="CheckBox" parent="Center/Panel/VBox/HBox/VBox2"]
+[node name="Preview2" type="CheckBox" parent="Center/Panel/VBox/HBox/VBox2" unique_id=1764321839]
 layout_mode = 2
 text = "Preview 2"
 
-[node name="RunTest" type="Button" parent="Center/Panel/VBox"]
+[node name="RunTest" type="Button" parent="Center/Panel/VBox" unique_id=559495994]
 layout_mode = 2
 disabled = true
 text = "Run Tests"

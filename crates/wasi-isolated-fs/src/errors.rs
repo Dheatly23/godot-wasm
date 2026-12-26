@@ -6,6 +6,7 @@ use std::num::TryFromIntError;
 
 use anyhow::Error as AnyError;
 use wiggle::GuestError;
+use wiggle::wasmtime_crate::MemoryAccessError;
 
 use crate::bindings::types::Errno;
 use crate::bindings::wasi::filesystem::types::ErrorCode as FSErrorCode;
@@ -435,6 +436,12 @@ impl From<FSErrorCode> for StreamError {
 impl From<Errno> for StreamError {
     fn from(v: Errno) -> Self {
         Self(StreamErrorInner::WasiP1(v))
+    }
+}
+
+impl From<MemoryAccessError> for StreamError {
+    fn from(v: MemoryAccessError) -> Self {
+        Self(StreamErrorInner::Any(v.into()))
     }
 }
 

@@ -40,7 +40,7 @@ memchr = { workspace = true, optional = true }
 
 [dependencies.godot]
 git = "https://github.com/godot-rust/gdext"
-rev = "a800399f6ae5017544a17bbb67e37c71168f404c"
+rev = "0d0db0ac0a22dd34a606241f76e3b1ffa64709e9"
 features = [
   "api-4-3",
   "experimental-threads",
@@ -137,7 +137,7 @@ rand_distr = { version = "^0.6", default-features = false }
 rand_core = { version = "^0.10" }
 
 [workspace.dependencies.wasmtime]
-version = "^51.0"
+version = "^52.0"
 default-features = false
 features = [
   "std",
@@ -145,7 +145,7 @@ features = [
 ]
 
 [workspace.dependencies.wiggle]
-version = "^51.0"
+version = "^52.0"
 default-features = false
 features = [
   "wasmtime",

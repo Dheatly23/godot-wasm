@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://drrbuolr657o5"]
+[gd_scene format=3 uid="uid://drrbuolr657o5"]
 
 [ext_resource type="Environment" uid="uid://cwmtgvxfifmvu" path="res://3DEnv.tres" id="1"]
 [ext_resource type="Script" uid="uid://c6xim76qutd38" path="res://script/3DRender.gd" id="2"]
@@ -14,11 +14,11 @@ vertex_color_is_srgb = true
 [sub_resource type="PlaneMesh" id="4"]
 size = Vector2(5, 5)
 
-[node name="Root" type="Node3D"]
+[node name="Root" type="Node3D" unique_id=2120955423]
 script = ExtResource("2")
 wasm_file = ExtResource("2_bxntl")
 
-[node name="Camera" type="Camera3D" parent="."]
+[node name="Camera" type="Camera3D" parent="." unique_id=2084139483]
 transform = Transform3D(0.707107, -0.5, 0.5, 0, 0.707107, 0.707107, -0.707107, -0.5, 0.5, 5.774, 5.774, 5.774)
 environment = ExtResource("1")
 projection = 1
@@ -26,18 +26,17 @@ current = true
 size = 10.0
 script = ExtResource("3")
 
-[node name="OmniLight" type="DirectionalLight3D" parent="."]
+[node name="OmniLight" type="DirectionalLight3D" parent="." unique_id=672394991]
 transform = Transform3D(-0.5, -0.433013, 0.75, 0, 0.866026, 0.5, -0.866025, 0.25, -0.433013, 0, 0, 0)
 
-[node name="Mesh" type="MeshInstance3D" parent="."]
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1699580293]
 material_override = SubResource("3")
 mesh = SubResource("4")
-skeleton = NodePath("")
 
-[node name="UI" type="CanvasLayer" parent="."]
+[node name="UI" type="CanvasLayer" parent="." unique_id=1327268667]
 layer = 2
 
-[node name="Root" type="Control" parent="UI"]
+[node name="Root" type="Control" parent="UI" unique_id=1238695067]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -46,7 +45,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("4_qjrb1")
 
-[node name="Panel" type="PanelContainer" parent="UI/Root"]
+[node name="Panel" type="PanelContainer" parent="UI/Root" unique_id=1113309780]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 1
 anchors_preset = -1
@@ -56,14 +55,14 @@ offset_top = 20.0
 offset_bottom = -20.0
 grow_vertical = 2
 
-[node name="VBox" type="VBoxContainer" parent="UI/Root/Panel"]
+[node name="VBox" type="VBoxContainer" parent="UI/Root/Panel" unique_id=410180654]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 
-[node name="Label" type="Label" parent="UI/Root/Panel/VBox"]
+[node name="Label" type="Label" parent="UI/Root/Panel/VBox" unique_id=1957017603]
 layout_mode = 2
 
-[node name="TypeLst" type="ItemList" parent="UI/Root/Panel/VBox"]
+[node name="TypeLst" type="ItemList" parent="UI/Root/Panel/VBox" unique_id=1004916270]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 size_flags_vertical = 3

@@ -1,23 +1,23 @@
-[gd_scene load_steps=5 format=3 uid="uid://cic1fq6ug00ur"]
+[gd_scene format=3 uid="uid://cic1fq6ug00ur"]
 
 [ext_resource type="Script" uid="uid://cnerj8lq2wwhe" path="res://script/2DRender.gd" id="1"]
 [ext_resource type="Script" uid="uid://dh0g5jmigapvf" path="res://script/2DCamera.gd" id="2"]
 [ext_resource type="WasmModule" uid="uid://c0t6myf3ei6af" path="res://wasm/two_d_render.wasm" id="2_t4lco"]
 [ext_resource type="Theme" uid="uid://cia5aaiffmela" path="res://theme/default.tres" id="3"]
 
-[node name="Root" type="Node2D"]
+[node name="Root" type="Node2D" unique_id=1324919762]
 script = ExtResource("1")
 wasm_file = ExtResource("2_t4lco")
 
-[node name="Camera" type="Camera2D" parent="."]
+[node name="Camera" type="Camera2D" parent="." unique_id=1673448846]
 script = ExtResource("2")
 
-[node name="Sprite" type="Sprite2D" parent="."]
+[node name="Sprite" type="Sprite2D" parent="." unique_id=374576286]
 
-[node name="UI" type="CanvasLayer" parent="."]
+[node name="UI" type="CanvasLayer" parent="." unique_id=235369227]
 layer = 2
 
-[node name="Root" type="Control" parent="UI"]
+[node name="Root" type="Control" parent="UI" unique_id=2071630251]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -26,7 +26,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("3")
 
-[node name="Panel" type="PanelContainer" parent="UI/Root"]
+[node name="Panel" type="PanelContainer" parent="UI/Root" unique_id=1372244904]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -35,14 +35,14 @@ offset_top = 20.0
 offset_bottom = -20.0
 grow_vertical = 2
 
-[node name="VBox" type="VBoxContainer" parent="UI/Root/Panel"]
+[node name="VBox" type="VBoxContainer" parent="UI/Root/Panel" unique_id=791398514]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="UI/Root/Panel/VBox"]
+[node name="Label" type="Label" parent="UI/Root/Panel/VBox" unique_id=1713848086]
 custom_minimum_size = Vector2(120, 0)
 layout_mode = 2
 
-[node name="TypeLst" type="ItemList" parent="UI/Root/Panel/VBox"]
+[node name="TypeLst" type="ItemList" parent="UI/Root/Panel/VBox" unique_id=1799289193]
 layout_mode = 2
 size_flags_vertical = 3
 allow_reselect = true

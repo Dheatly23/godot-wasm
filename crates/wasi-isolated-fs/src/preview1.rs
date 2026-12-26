@@ -461,6 +461,7 @@ impl<'a, 'b> MemIO<'a, 'b, Ciovec> {
                 .get(s..)
                 .and_then(|v| v.get(..l))
                 .map(|v| unsafe { transmute::<&[UnsafeCell<u8>], &[u8]>(v) }),
+            GuestMemory::Ranges(mem) => Some(mem.data_range(s..s + l)?),
         };
         let Some(src) = src else {
             return Err(GuestError::PtrOutOfBounds(Region {
@@ -1359,6 +1360,7 @@ impl crate::bindings::wasi_snapshot_preview1::WasiSnapshotPreview1 for WasiConte
                         transmute::<&[UnsafeCell<u8>], &mut [u8]>(v)
                     }
                 }),
+                GuestMemory::Ranges(mem) => Some(mem.data_range_mut(s..s + l)?),
             };
             let Some(mut buf) = b else {
                 return Err(GuestError::PtrOutOfBounds(Region {
@@ -2284,6 +2286,7 @@ impl crate::bindings::wasi_snapshot_preview1::WasiSnapshotPreview1 for WasiConte
                     transmute::<&[UnsafeCell<u8>], &mut [u8]>(v)
                 }
             }),
+            GuestMemory::Ranges(mem) => Some(mem.data_range_mut(s..s + l)?),
         };
         if let Some(src) = src {
             self.secure_rng.fill_bytes(src);

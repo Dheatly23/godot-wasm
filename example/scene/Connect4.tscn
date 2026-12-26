@@ -1,21 +1,21 @@
-[gd_scene load_steps=5 format=3 uid="uid://cv463osoyyr5k"]
+[gd_scene format=3 uid="uid://cv463osoyyr5k"]
 
 [ext_resource type="Texture2D" uid="uid://cjg4g6d43017p" path="res://img/Selector.png" id="1"]
 [ext_resource type="TileSet" uid="uid://djo14d5vl1f1i" path="res://img/chip_tileset.tres" id="2"]
 [ext_resource type="WasmModule" uid="uid://bwjr6fptfyo7t" path="res://wasm/connect_4.wasm" id="2_a4mak"]
 [ext_resource type="Script" uid="uid://hjchwqjddyuo" path="res://script/Connect4.gd" id="3"]
 
-[node name="Root" type="Node2D"]
+[node name="Root" type="Node2D" unique_id=1622599908]
 script = ExtResource("3")
 wasm_file = ExtResource("2_a4mak")
 
-[node name="Camera2D" type="Camera2D" parent="."]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1903733914]
 
-[node name="Tiles" type="TileMap" parent="."]
+[node name="Tiles" type="TileMap" parent="." unique_id=227504883]
 tile_set = ExtResource("2")
 format = 2
 
-[node name="Selector" type="Sprite2D" parent="Tiles"]
+[node name="Selector" type="Sprite2D" parent="Tiles" unique_id=58523973]
 visible = false
 texture = ExtResource("1")
 centered = false

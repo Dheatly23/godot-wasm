@@ -1,4 +1,4 @@
-[gd_scene load_steps=14 format=3 uid="uid://qlix1kvnk7jl"]
+[gd_scene format=3 uid="uid://qlix1kvnk7jl"]
 
 [ext_resource type="Script" uid="uid://bd7fyh44y5q22" path="res://script/SidebarMenu.gd" id="1"]
 [ext_resource type="Theme" uid="uid://cia5aaiffmela" path="res://theme/default.tres" id="2"]
@@ -14,7 +14,7 @@
 [ext_resource type="PackedScene" uid="uid://cic1fq6ug00ur" path="res://scene/2DRender.tscn" id="10"]
 [ext_resource type="PackedScene" uid="uid://dfl1g8vtwmt2f" path="res://scene/TestWasi.tscn" id="11_fr2jm"]
 
-[node name="Main" type="Control"]
+[node name="Main" type="Control" unique_id=471158029]
 texture_filter = 1
 texture_repeat = 1
 layout_mode = 3
@@ -38,30 +38,30 @@ scenes = Dictionary[String, PackedScene]({
 "Test WASI": ExtResource("11_fr2jm")
 })
 
-[node name="BGLayer" type="CanvasLayer" parent="."]
+[node name="BGLayer" type="CanvasLayer" parent="." unique_id=1666062090]
 layer = -1
 
-[node name="BG" type="ColorRect" parent="BGLayer"]
+[node name="BG" type="ColorRect" parent="BGLayer" unique_id=1178547658]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 mouse_filter = 2
 color = Color(0, 0, 0, 1)
 
-[node name="SubViewportContainer" type="SubViewportContainer" parent="."]
+[node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=1063584573]
 layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
 stretch = true
 
-[node name="SubViewport" type="SubViewport" parent="SubViewportContainer"]
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer" unique_id=1540550806]
 transparent_bg = true
 handle_input_locally = false
 canvas_item_default_texture_filter = 0
 size = Vector2i(1152, 648)
 render_target_update_mode = 4
 
-[node name="LogContainer" parent="." instance=ExtResource("5")]
+[node name="LogContainer" parent="." unique_id=583620544 instance=ExtResource("5")]
 layout_mode = 0
 anchors_preset = 0
 anchor_top = 1.0
@@ -73,7 +73,7 @@ offset_bottom = -20.0
 grow_vertical = 0
 label_count = 50
 
-[node name="Detect" type="Control" parent="."]
+[node name="Detect" type="Control" parent="." unique_id=1639263116]
 anchors_preset = 0
 anchor_left = 1.0
 anchor_right = 1.0
@@ -81,7 +81,7 @@ anchor_bottom = 1.0
 offset_left = -30.0
 mouse_filter = 1
 
-[node name="SidebarMenu" type="Container" parent="."]
+[node name="SidebarMenu" type="Container" parent="." unique_id=1083514966]
 layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -91,18 +91,18 @@ script = ExtResource("1")
 side = 2
 offset = 1.0
 
-[node name="Panel" type="PanelContainer" parent="SidebarMenu"]
+[node name="Panel" type="PanelContainer" parent="SidebarMenu" unique_id=1550286967]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 
-[node name="Scroller" type="ScrollContainer" parent="SidebarMenu/Panel"]
+[node name="Scroller" type="ScrollContainer" parent="SidebarMenu/Panel" unique_id=1800481540]
 layout_mode = 2
 horizontal_scroll_mode = 0
 
-[node name="VBox" type="VBoxContainer" parent="SidebarMenu/Panel/Scroller"]
+[node name="VBox" type="VBoxContainer" parent="SidebarMenu/Panel/Scroller" unique_id=2110240403]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Label" type="Label" parent="SidebarMenu/Panel/Scroller/VBox"]
+[node name="Label" type="Label" parent="SidebarMenu/Panel/Scroller/VBox" unique_id=1641006478]
 layout_mode = 2
 text = "Examples:"
